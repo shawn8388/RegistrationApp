@@ -15,7 +15,7 @@ const db = mysql.createConnection({
     host: 'c237-yewyih-mysql.mysql.database.azure.com',
     user: 'c237_003',
     password: 'c237003@2026!',
-    database: 'c237_003_120_team3', // ⚠️ CHANGE THIS if your teacher's database name is different
+    database: 'c237_003_l20_team3', // ⚠️ CHANGE THIS if your teacher's database name is different
     ssl: {} //Empty object defaults to trusting the server's certificate. This is required for Azure MySQL connections.
 });
 // ==============================================================
