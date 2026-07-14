@@ -9,12 +9,24 @@ const flash = require('connect-flash');
 const app = express();
 
 // Database connection
+// ==============================================================
+// COMMENTED OUT: Local database connection (Do not delete this!)
+// const db = mysql.createConnection({
+//     host: 'localhost',
+//     user: 'root',
+//     password: 'Shawn_t0070863h',
+//     database: 'C237_usersdb'
+// });
+
+// ADDED: Azure Cloud Database Connection
+// ⚠️ YOU MUST UPDATE THE 4 PLACEHOLDERS BELOW WITH YOUR LECTURER'S VALUES ⚠️
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'Shawn_t0070863h',
-    database: 'C237_usersdb'
+    host: '<your_azure_hostname>.mysql.database.azure.com', // e.g. c237-db.mysql.database.azure.com
+    user: '<your_azure_username>',                          // Provided by lecturer
+    password: '<your_azure_password>',                      // Provided by lecturer
+    database: '<your_team_database_name>'                   // e.g. c237_0xx_team1_db
 });
+// ==============================================================
 
 db.connect((err) => {
     if (err) {
